@@ -157,7 +157,6 @@
 
 
 /* ─── SSB Labs / Claude Motion Toolkit landing page ─── */
-@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap');
 
 :root { --ssb-purple: #68389E; --ssb-black: #000000; --ssb-white: #FFFFFF; }
 html { scroll-behavior: smooth; }
