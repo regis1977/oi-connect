@@ -27,12 +27,13 @@ export const Route = createFileRoute("/")({
         content: "Turn ideas into motion with Claude Code.",
       },
       { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
     ],
   }),
   component: Index,
 });
 
-const checkoutUrl = import.meta.env.VITE_CHECKOUT_URL || "#pricing";
+const checkoutUrl = import.meta.env['VITE_CHECKOUT_URL'] || "#pricing";
 
 const contents = [
   {
