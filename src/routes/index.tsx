@@ -7,7 +7,6 @@ import {
   FileText,
   Layers3,
   Play,
-  Sparkles,
   WandSparkles,
 } from "lucide-react";
 import TopoField from "@/components/ui/topo-field";
